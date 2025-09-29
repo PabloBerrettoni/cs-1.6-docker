@@ -1,0 +1,9 @@
+// Counter-Strike 1.6 Docker Server config
+hostname "{{SERVER_NAME}}"
+rcon_password "{{RCON_PASSWORD}}"
+mp_timelimit 30
+mp_maxrounds 20
+sv_lan 0
+sv_downloadurl ""
+sv_allowdownload 1
+sv_allowupload 1
